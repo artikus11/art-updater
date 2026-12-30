@@ -18,6 +18,12 @@ Credentials для v1: GitHub PAT в конфиге сайта (`AUP_GITHUB_TOKE
 
 ## Changelog
 
+### Unreleased
+
+- `Art\Updater\PluginInstaller` — установка отсутствующего плагина по slug из релиза (`update-metadata.json` + ZIP-ассет), `Plugin_Upgrader` + `upgrader_pre_download` с `AUP_GITHUB_TOKEN`; контракт `get_update()` не менялся. Результат — массив `success`/`error_code` (коды `aup_*`), не исключения
+- `Config`: коды ошибок установки `aup_no_provider`/`aup_metadata`/`aup_not_in_release`/`aup_package`/`aup_already_installed`/`aup_install`
+- `Snapshot::get_package_url()` — URL ZIP-ассета плагина из snapshot
+
 ### 1.1.1
 
 - из dev-зависимостей убраны PHPUnit, WP_Mock, Mockery, function-mocker

@@ -61,7 +61,7 @@ final class GitHubProvider implements UpdateProviderInterface {
 		$release      = isset( $raw['release'] ) && is_string( $raw['release'] ) ? $raw['release'] : null;
 		$generated_at = isset( $raw['generated_at'] ) && is_string( $raw['generated_at'] ) ? $raw['generated_at'] : null;
 
-		return new Snapshot( $raw['plugins'], $release, $generated_at );
+		return new Snapshot( $raw['plugins'], $release, $generated_at, is_array( $raw['assets'] ) ? $raw['assets'] : [] );
 	}
 
 	public function clear_cache(): bool {

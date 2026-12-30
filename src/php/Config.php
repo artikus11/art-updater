@@ -22,6 +22,15 @@ final class Config {
 	public const string ERROR_REDIRECT = 'aup_redirect';
 	public const string ERROR_DOWNLOAD = 'aup_download';
 
+	public const string ERROR_NO_PROVIDER     = 'aup_no_provider';
+	public const string ERROR_METADATA        = 'aup_metadata';
+	public const string ERROR_NOT_IN_RELEASE  = 'aup_not_in_release';
+	public const string ERROR_PACKAGE         = 'aup_package';
+	public const string ERROR_ALREADY_PRESENT = 'aup_already_installed';
+	public const string ERROR_INSTALL         = 'aup_install';
+	public const string ERROR_UP_TO_DATE      = 'aup_up_to_date';
+	public const string ERROR_NOT_FOUND       = 'aup_not_found';
+
 	public static function constant_string( string $name ): string {
 		if ( ! defined( $name ) ) {
 			return '';
